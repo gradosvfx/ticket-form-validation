@@ -1,0 +1,57 @@
+/* estilos para el cuerpo del documento */
+body { 
+    font-family: Calibri, sans-serif; /* establece la fuente principal de la página */
+    background-color: #f4f4f4; /* color de fondo de la página */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* centra los elementos*/
+}
+
+/* estilos para el encabezado */
+header {
+    background-color: #007bff; /* color de fondo azul*/
+    color: white; /* color del texto blanco */
+    padding: 20px;
+    text-align: center; /* centra el texto*/
+    width: 100%; /* para que el encabezado ocupe todo el ancho de la pagina */
+}
+
+/* estilos para el contenedor principal */
+.contenedor { 
+    background-color: white;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px; /* redondea los bordes */
+    width: 80%; /* ancho del contenedor del 80% del ancho disponible */
+    max-width: 600px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1); /* sombra en el recuadro blanco */
+    text-align: center;
+}
+
+/* estilos para la sección de detalles */
+.detalle-compra {
+    text-align: left; /* alineación del texto a la izquierda*/
+    margin-bottom: 20px;
+}
+
+.detalle-compra p {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+/* estilos para el botón */
+.boton {
+    display: inline-block;
+    background-color: #007bff;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background 0.3s ease;
+}
+
+.boton:hover {
+    background-color: #0056b3; /* color de fondo más oscuro cuando se pasa el cursor por encima del botón*/
+}

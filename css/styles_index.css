@@ -1,0 +1,184 @@
+body{
+	background-color: #f1f4f8;
+	font-family: Calibri, sans-serif;
+} /*se define el estilo base que va a tener toda la pagina */
+
+
+/* estilos para el encabezado */
+h1, h2 { 	
+    font-family: Verdana, sans-serif;
+    text-align: center;
+    /*color: #007bff; --- desactivado. Al final estoy usando el negro*/
+} 	/*aunque el body tiene asignada la tipografía Calibri, los elementos h1 y h2 usarán la tipografía Verdana ya que tiene mayor prioridad (cascada). */
+
+
+/* estilos para la imagen del Grupo */
+.img {
+   	border-radius: 5%; /*bordes redondeados */
+    	max-width: 400px;
+
+	display: block;
+	margin: 0 auto; /* se necesita "display: block;"*/ 
+}
+
+#descripcion { /* selector del id descripcion*/
+    	background-color: #ffffff; /* fondo blanco sin margenes */
+    	padding: 20px; /*margen superior e inferior*/
+	border-radius: 15px; /* esquinas redondeadas */
+	margin: 20px auto;
+    	width: 80%; /* ajusta el tamaño del rectángulo dejando margen entre la pagina y el rectangulo */
+	text-align: center; /*alinea el texto dentro del rectangulo*/
+	box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1); /* sombra en el rectangulo. el 0 es la sombra lateral, el 4px es la sombra inferior y el 8 el blur*/   
+}
+
+
+
+
+/* centrar y definir tamaño tabla */
+table {
+    	width: 100%; /* mantiene la tabla dentro del contenedor */
+    	max-width: 1000px; /* ajusta el ancho máximo */
+    	margin: 0px auto;   	
+    	font-size: 18px;
+	background-color: #ffffff; /* fondo blanco sin margenes */
+	padding: 20px; /*margen superior e inferior*/
+	border-radius: 15px; /* esquinas redondeadas */
+	margin: 20px auto;
+	box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);  
+}
+
+/* creacion de las lineas de la tabla y bordes */
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+/* colores tabla */
+
+/* 1. encabezado de la tabla */
+th {
+    background-color: #3a7162;
+    color: white;
+}
+
+/* Colores alternos en las filas */
+tr:nth-child(even) {
+    background-color: #cbe5de; /* #a8d1c6;   #a8d1c6;  */
+}
+
+/*<-------------------------------------------------- extra: efecto seleccion con mouse*/
+tr:hover {
+    background-color: #e2efec; /*#d1ecf1;*/
+}
+
+
+
+
+form { /* creacion de un fondo blanco para el formulario*/
+
+    max-width: 700px; /*ancho formulario*/
+    margin: 0 auto; /* centrar formulario*/
+    background-color: #ffffff;
+    padding: 20px; /* espacio borde del formulario a partir del texto*/
+    border-radius: 10px; /* puntas redondeadas*/
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+fieldset {
+    border: 1px solid #ccc;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+
+legend { /*negrita elementos formulario*/
+    	font-weight: bold;
+ 	 padding: 0px 10px; /* espacio entre el texto del fieldset y la linea */
+    	margin-bottom: 2px; /* espacio alto del fieldset */
+   
+}
+
+
+.form-group {
+    display: flex;
+    /*justify-content: space-between;*/
+    align-items: center;
+    margin-bottom: 10px;
+	gap: 10px; /* Ajusta el espacio entre el texto y el input */
+}
+
+    
+
+
+.form-group input,
+.form-group select {
+    flex: 2;
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+
+
+.terminos-container {
+    display: flex;
+    align-items: center; /* alinea verticalmente */
+    gap: 8px; /* ajusta la distancia entre el checkbox y el texto */
+}
+
+
+
+
+
+/* botón de confirmación */
+button {
+    background-color: #007BFF;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+
+
+
+/* otros*/
+
+hr {
+    border: none;           
+    height: 1px;            
+    background-color: #ceddf1; /* color de la línea */
+    width: 100%;             /* ancho de la línea */
+    margin-top: px;            /* espacio arriba de la línea */
+    margin-bottom: 50px;
+}
+
+
+h2 {
+   
+    margin-left: 50px; /* agrega un margen de 20px a la derecha */
+	 margin-bottom: -2px;
+	 margin-top: 100px;
+}
+
+
+.letra_pequeña {
+    font-size: 12px;
+}
+
+.margen{
+	margin-left: 20px; /* separa solo el primer párrafo de la izquierda */
+} /*con .letra_pequeña he afectado a los dos elementos asignados a esa class, pero con .margen añado un estilo extra solo a uno de los dos */
+
+.asterisco-rojo {
+    color: red;
+}

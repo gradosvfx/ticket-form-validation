@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<!--_____________________________________________________________________________________________________________-->
+<head>
+    	<meta charset="UTF-8">
+    	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+   	<title>Bring me the horizon</title>	
+	<link rel="stylesheet" href="css/styles_index.css">
+	<script src="js/script_formulario.js" defer></script>
+</head>
+
+
+<!-- bloque 1 _____________________________________________________________________________________________________________-->
+<body>
+    	<h1>Bring Me the Horizon</h1> <!--titulo principal-->
+	<img class="img" src="img/grupo.jpg" alt="BMTH" width="400"> <!--referenciamos una imagen y le asignamos el tamaño máximo requerido en el proyecto-->
+
+<div id="descripcion"> <!--parrafo con la descripcion del grupo-->
+    	<p>Bring Me the Horizon es una banda británica de metalcore y rock alternativo 
+	formada en Sheffield, Inglaterra, en 2004. <br>Con un estilo que ha evolucionado desde el deathcore 
+	inicial hasta una fusión de metal, electrónica y pop, la banda es conocida por su innovación y 
+	versatilidad musical. <br>Liderada por el vocalista Oliver Sykes, la formación actual incluye a Lee Malia (guitarra), 
+	Matt Kean (bajo), Matt Nicholls (batería) y Jordan Fish (teclados y producción). <br>Han lanzado álbumes influyentes como:<br><br> Sempiternal (2013), 
+	That's the Spirit (2015) y amo (2019), consolidándose como una de las bandas más destacadas de la escena alternativa contemporánea.</p>
+</div>
+
+
+<!-- bloque 2 _____________________________________________________________________________________________________________-->
+<br>
+<h2>Fechas de Conciertos</h2>
+<hr>
+<table> <!--creacion de la tabla-->
+    <tr> <!-- fila-->
+        <th>Fecha</th> <!--encabezado de la columna-->
+	<th>Hora</th>
+        <th>Ciudad</th>
+	<th>Precio</th>
+    </tr>
+    <tr>
+        <td>15 de abril de 2025</td> <!--celda-->
+	<td>21:30</td>
+        <td>Madrid, España</td>
+	<td>49,50€</td>
+    </tr>
+    <tr>
+        <td>20 de abril de 2025</td>
+	<td>21:00</td>
+        <td>Barcelona, España</td>
+	<td>49,50€</td>
+    </tr>
+    <tr>
+        <td>25 de abril de 2025</td>
+	<td>21:00</td>
+        <td>Valencia, España</td>
+	<td>49,50€</td>
+    </tr>
+</table>
+
+
+<!--bloque 3 _____________________________________________________________________________________________________________-->
+<br>
+<h2>Reserva tus entradas</h2>
+<hr>
+<form action="#" method="GET"> <!-- Contenedor para agrupar los elementos del formulario -->
+
+    <fieldset> <!--contenedor para agrupar elementos dentro de un formulario-->
+
+        <legend>Formulario de Compra</legend>
+
+        <fieldset>
+            <legend>Información personal</legend>
+
+            <div class="form-group"> <!-- Campo para ingresar el nombre del usuario, tipo texto -->
+                <label  for="nombre">* Nombre:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Escribe su nombre">
+            </div>
+
+            <div class="form-group">
+                <label for="apellido">Apellido:</label>
+                <input type="text" id="apellido" name="apellido" placeholder="Escribe su apellido">
+            </div>
+
+            <div class="form-group">
+                <label for="email">* email:</label>
+                <input type="email" id="email" name="email" placeholder="Escribe su correo electronico">
+            </div>
+
+            <div class="form-group"> <!-- selector de fecha y ciudad del concierto, tipo date para que aparezca un calendario -->
+                <label for="fecha_nac">Fecha de nacimiento:</label>
+                <input type="date" id="fecha_nac" name="fecha_nac">
+            </div>
+        </fieldset>
+
+        <br>
+
+        <fieldset> <!-- Contenedor para agrupar los datos del concierto -->
+            <legend>Datos del concierto</legend>
+            <div class="form-group">
+                <label for="fecha">Selecciona la fecha y lugar:</label>
+                <select id="fecha" name="fecha"> <!-- selector de fechas con 3 opciones definidas con <option> -->
+                    <option value="madrid-15">15 de abril de 2025 - Madrid</option>
+                    <option value="barcelona-20">20 de abril de 2025 - Barcelona</option>
+                    <option value="valencia-25">25 de abril de 2025 - Valencia</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="cantidad">Cantidad de entradas:</label>
+                <input type="number" id="cantidad" name="cantidad" min="1" max="10" required>
+            </div>
+
+            <div class="form-group">
+                <label for="categoria">Categoría:</label>
+                <select id="categoria" name="categoria">
+                    <option value="general">General</option>
+                    <option value="vip">VIP</option>
+                    <option value="premium">Premium</option>
+                </select>
+            </div>
+        </fieldset>
+
+        <br>
+
+        <fieldset> 
+            <legend>Método de pago</legend>
+            <div class="form-group" id="metodoPago"> <!-- agrupa los inputs de tipo radio y las etiquetas -->
+        
+                <input type="radio" id="tarjeta" name="pago" value="tarjeta" required> <!-- radio button -->
+                <label for="tarjeta">Tarjeta de crédito</label> <!-- etiqueta asociada al radio -->
+                <img class="pago_icono" src="img/master.png" width="30">  <!-- referenciamos icono de mastrcard y definimos un tamaño pequeño-->
+
+                <input type="radio" id="paypal" name="pago" value="paypal">
+                <label for="paypal">paypal</label>
+		<img class="pago_icono" src="img/PayPal.png" width="60">
+                
+                <input type="radio" id="transferencia" name="pago" value="transferencia">
+                <label for="transferencia">Transferencia bancaria</label>
+		<img class="pago_icono" src="img/bizum.jpg" width="65">
+
+            </div>
+        </fieldset>
+
+        <br>
+
+        <div class="terminos-container"> 
+            <input type="checkbox" id="terminos" name="terminos" required> <!-- checkbox para aceptar términos -->
+            <label for="terminos">Acepto los términos y condiciones</label> <!-- etiqueta para el checkbox -->
+        </div>
+
+        <br><br>      
+    </fieldset>
+	<button type="button" onclick="enviarDatos()">Comprar</button> <!-- botón para enviar el formulario -->
+	<p class="letra_pequeña">* campo obligatorio</p>
+	
+</form>
+</body>
+
+<br>
+<br>
+<p class="letra_pequeña margen">© 2025 Sony Music Entertainment UK Ltd</p>
+</html>
